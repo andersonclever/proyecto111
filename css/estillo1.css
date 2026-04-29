@@ -1,0 +1,160 @@
+body
+{
+    background-image: url(../imagenes/fondo4.gif);
+    background-size: cover;
+    color: azure;
+}
+.padre
+{
+    background-color: blueviolet;
+    padding: 5px;
+    border-radius: 20px;
+}
+header
+{
+    width: 100%;
+    background-color: black;
+    border-radius: 20px;
+}
+.logo
+{
+    background-color: brown;
+    width: 90px;
+    height: 50px;
+}
+.titulo
+{
+    background-color: brown;
+    width: 1230PX;
+    height: 50px;
+    font-size: 20px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+    text-decoration: wavy;
+    padding: 5px;
+    font-size: 40px;
+    border-radius: 20px;
+
+}
+nav
+{
+    width: 100%;
+    height: 50%;
+    color: azure;
+    background-image: url(../imagenes/fondo7.gif);
+}
+.caja
+{
+    width: 100%;
+    border: 3px;
+    height: 35px;
+    border-radius: 7px;
+    border-style: double;
+    margin: 10px;
+    padding: 0px;
+    font-size: 30px;
+    text-align: center;
+    color: azure;
+}
+section
+{
+    background-color: black;
+    margin: 5px;
+    color: blueviolet;
+    padding: 20px;
+        background-image: url(../imagenes/fondo7.gif);
+    background-size: cover;
+}
+footer
+{
+    background-color: black;
+    margin: 3px;
+    padding: 5px;
+    border: 3px;
+    border-color: beige;
+    border-radius: 10px;
+    border-style: double;
+    transition: 1s;
+}
+img
+{
+  max-width: 100%;
+  height: 100%;
+}
+a
+{
+    text-decoration: none;
+    color: azure;
+    transition: 0.4s;
+
+}
+a:hover{
+    color: blueviolet;
+
+}
+.babague table
+{
+    width: 100%;
+  table-layout: fixed;
+  color: azure;
+}
+.babague img
+{
+    width: 400px;
+    border: 4px;
+    border-color: azure;
+    border-radius: 10px;
+    border-style: double;
+}
+.linux table
+{
+    width: 100%;
+  table-layout: fixed;
+  background-image: url(../imagenes/fondo7.gif);
+  background-size: cover;
+  color: azure;
+}
+.linux h1
+{
+     color: blueviolet;
+     font-size: 50px;
+}
+.home1 img{
+    border: 6px;
+    border-color: azure;
+    border-style: double;
+}
+p
+{
+    color: azure;
+}
+.generacion table h1
+{
+    color: blueviolet;
+}
+.generacion table
+{
+    color: azure;
+}
+.binario table
+{
+      width: 100%;
+  table-layout: fixed;
+  color: azure;
+}
+.binario td{
+     width: 50%;
+  vertical-align: top;
+}
+.binario h1{
+    font-size: 65px;
+    color: darkorchid;
+}
+.dibujos
+{
+   width: 100%;
+  table-layout: fixed;
+  color: azure;
+  height: 400px;
+  
+}
